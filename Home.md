@@ -1,0 +1,93 @@
+Welcome to the iso_cfm wiki!
+
+## Example of json file:
+`{
+    "AutoSpinUpTime": false, 
+    "D_surf": 1.0, 
+    "H": 3400, 
+    "HbaseSpin": 3100, 
+    "InputFileFolder": "modelInput", 
+    "InputFileNameIso": "CFM_age_isotope.csv", 
+    "InputFileNameTemp": "cfm_mytests/cfm_my_forcings/temp_forcing_st_st.csv", 
+    "InputFileNamebdot": "cfm_mytests/cfm_my_forcings/accum_forcing_st_st.csv", 
+    "P_atm": 0.7, 
+    "SeasonalTcycle": false, 
+    "TAmp": 10, 
+    "TWriteInt": 400, 
+    "_alpha_17_options": [
+        "Majoube", 
+        "Ellehoj"
+    ], 
+    "_alpha_18_options": [
+        "Majoube", 
+        "Ellehoj"
+    ], 
+    "_alpha_D_options": [
+        "Merlivat", 
+        "Ellehoj", 
+        "Lamb"
+    ], 
+    "_comment1": "bdot is in units of m ice equivalent. Is this strictly true? Should just make everything water...", 
+    "_isoOptions": [
+        "18", 
+        "D", 
+        "NoDiffusion"
+    ], 
+    "_p_ice_options": [
+        "sigfus_2000", 
+        "p_clausius_simple", 
+        "p_clausius_Lt"
+    ], 
+    "_physRhoOptions": [
+        "HLdynamic", 
+        "HLSigfus", 
+        "Li2004", 
+        "Li2011", 
+        "Helsen2008", 
+        "Arthern2010S", 
+        "Arthern2010T", 
+        "Spencer2001", 
+        "Goujon2003", 
+        "Barnola1991", 
+        "Morris2013", 
+        "\u2026"
+    ], 
+    "_tortuosity_options": [
+        "johnsen2000", 
+        "schwander1989", 
+        "witrant2012"
+    ], 
+    "alpha_17": "Majoube", 
+    "alpha_18": "Majoube", 
+    "alpha_D": "Merlivat", 
+    "bdot0": 0.1, 
+    "bdot_options": [
+        "instant", 
+        "mean"
+    ], 
+    "bdot_type": "instant", 
+    "calcGrainSize": false, 
+    "du_dx": 1e-05, 
+    "heatDiff": true, 
+    "iso": "NoDiffusion", 
+    "isoDiff": false, 
+    "p_ice": "sigfus_2000", 
+    "physGrain": false, 
+    "physRho": "HLdynamic", 
+    "plotsFolder": "Plots", 
+    "plotting": "on", 
+    "r2s0": 1e-08, 
+    "resultsFileName": "sensitivity_test_rho_co.hdf5", 
+    "resultsFolder": "cfm_mytests/steady_state_test_results_temp/", 
+    "rho_co_iso": 802.1727992264534, 
+    "rhos0": 350.0, 
+    "spacewriteint": 1, 
+    "spinFileName": "vastestsspinspin.hdf5", 
+    "stpsPerYear": 1.0, 
+    "stpsPerYearSpin": 1.0, 
+    "strain": false, 
+    "tortuosity": "johnsen2000", 
+    "writehdf5": true, 
+    "yearSpin": 1000, 
+    "years": 1000.0
+}`
